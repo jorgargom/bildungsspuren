@@ -45,7 +45,7 @@
   if (reduceMotion || !("IntersectionObserver" in window)) return;
 
   const revealItems = document.querySelectorAll(
-    ".hero, main > .section, .topics .topic, .article, .empty, .project, .contact"
+    ".hero, main > .section, .topics .topic, .empty, .project, .contact"
   );
   if (!revealItems.length) return;
 
